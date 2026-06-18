@@ -1,0 +1,12 @@
+[package]
+name = "ghost8"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "a pure-CPU, no_std game engine."
+homepage = "https://github.com/baist-0"
+keywords = ["gamedev", "graphics", "engine"]
+repository = "https://github.com/baist-0/ghost8"
+readme = "README.md"
+
+[dependencies]
